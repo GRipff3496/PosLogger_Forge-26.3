@@ -1,0 +1,11 @@
+{
+  "mappings.channel": "official",
+  "mappings.csv.artifact": "net.minecraft:mappings_official:26.3-20260918.230105@zip",
+  "mappings.csv.file": "C:\\GradleHome\\caches\\minecraftforge\\forgegradle\\mavenizer\\caches\\mcp\\de\\oceanlabs\\mcp\\mcp_config\\26.3-20260918.230105\\data\\mapings\\official\\26.3\\official.zip",
+  "mappings.version": "26.3",
+  "mc.version": "26.3",
+  "mcp.artifact": "de.oceanlabs.mcp:mcp_config:26.3-20260918.230105@zip",
+  "mcp.version": "26.3-20260918.230105",
+  "patcher.modules": "",
+  "spec": "1"
+}

@@ -1,0 +1,157 @@
+---- Minecraft Crash Report ----
+// I let you down. Sorry :(
+
+Time: 2026-12-06 23:17:00
+Description: Mod loading error has occurred
+
+java.lang.Exception: Mod Loading has failed
+	at TRANSFORMER/net.minecraftforge.forge@66.1.8/net.minecraftforge.logging.CrashReportExtender.dumpModLoadingCrashReport(CrashReportExtender.java:49) [forge-26.3-66.1.8.jar%231!/:?]
+	at TRANSFORMER/net.minecraftforge.forge@66.1.8/net.minecraftforge.client.loading.ClientModLoader.completeModLoading(ClientModLoader.java:112) [forge-26.3-66.1.8.jar%231!/:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.Minecraft.lambda$new$7(Minecraft.java:734) [forge-26.3-66.1.8.jar%230!/:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.util.Util.ifElse(Util.java:709) [forge-26.3-66.1.8.jar%230!/:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.Minecraft.lambda$new$5(Minecraft.java:727) [forge-26.3-66.1.8.jar%230!/:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.gui.screens.LoadingOverlay.tick(LoadingOverlay.java:167) [forge-26.3-66.1.8.jar%230!/:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.gui.Gui.tick(Gui.java:125) [forge-26.3-66.1.8.jar%230!/:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.Minecraft.tick(Minecraft.java:1841) [forge-26.3-66.1.8.jar%230!/:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.Minecraft.runTick(Minecraft.java:1205) [forge-26.3-66.1.8.jar%230!/:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.Minecraft.run(Minecraft.java:928) [forge-26.3-66.1.8.jar%230!/:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.main.Main.main(Main.java:286) [forge-26.3-66.1.8.jar%230!/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?]
+	at SECURE-BOOTSTRAP/net.minecraftforge.fmlloader@26.3-66.1.8/net.minecraftforge.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:96) [fmlloader-26.3-66.1.8.jar!/:?]
+	at SECURE-BOOTSTRAP/net.minecraftforge.fmlloader@26.3-66.1.8/net.minecraftforge.fml.loading.targets.CommonLaunchHandler.lambda$makeService$0(CommonLaunchHandler.java:79) [fmlloader-26.3-66.1.8.jar!/:?]
+	at SECURE-BOOTSTRAP/cpw.mods.modlauncher@10.2.6/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:84) [modlauncher-10.2.6.jar!/:?]
+	at SECURE-BOOTSTRAP/cpw.mods.modlauncher@10.2.6/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:104) [modlauncher-10.2.6.jar!/:?]
+	at SECURE-BOOTSTRAP/cpw.mods.modlauncher@10.2.6/cpw.mods.modlauncher.Launcher.run(Launcher.java:151) [modlauncher-10.2.6.jar!/:?]
+	at SECURE-BOOTSTRAP/cpw.mods.modlauncher@10.2.6/cpw.mods.modlauncher.Launcher.main(Launcher.java:110) [modlauncher-10.2.6.jar!/:?]
+	at SECURE-BOOTSTRAP/cpw.mods.modlauncher@10.2.6/cpw.mods.modlauncher.BootstrapEntry.main(BootstrapEntry.java:17) [modlauncher-10.2.6.jar!/:?]
+	at net.minecraftforge.bootstrap@2.1.7/net.minecraftforge.bootstrap.Bootstrap.moduleMain(Bootstrap.java:188) [bootstrap-2.1.8.jar!/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?]
+	at net.minecraftforge.bootstrap.Bootstrap.bootstrapMain(Bootstrap.java:133) [bootstrap-2.1.8.jar:2.1.8]
+	at net.minecraftforge.bootstrap.Bootstrap.start(Bootstrap.java:53) [bootstrap-2.1.8.jar:2.1.8]
+	at net.minecraftforge.bootstrap.ForgeBootstrap.main(ForgeBootstrap.java:19) [bootstrap-2.1.8.jar:2.1.8]
+	at net.minecraftforge.launcher.Main$Launcher.run(Main.java:282) [slime-launcher-0.2.3.jar:0.2.3]
+	at net.minecraftforge.launcher.Main$Launcher.access$000(Main.java:268) [slime-launcher-0.2.3.jar:0.2.3]
+	at net.minecraftforge.launcher.Main.main(Main.java:57) [slime-launcher-0.2.3.jar:0.2.3]
+Transformer Audit:
+  net.minecraft.client.Minecraft
+    REASON: classloading
+    PLUGIN: accesstransformer:BEFORE
+  net.minecraft.client.gui.Gui
+    REASON: classloading
+  net.minecraft.client.gui.screens.LoadingOverlay
+    REASON: classloading
+  net.minecraft.client.main.Main
+    REASON: classloading
+  net.minecraft.util.Util
+    REASON: classloading
+  net.minecraftforge.client.loading.ClientModLoader
+    REASON: classloading
+  net.minecraftforge.logging.CrashReportExtender
+    REASON: classloading
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Render thread
+Suspected Mods: NONE
+Stacktrace:
+	at LAYER PLUGIN/net.minecraftforge.javafmlmod@26.3-66.1.8/net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber$EventBusSubscriberLogic.fail(AutomaticEventSubscriber.java:328) ~[javafmllanguage-26.3-66.1.8.jar!/:66.1.8]
+Transformer Audit:
+-- MOD posloggermod --
+Details:
+	Mod File: /E:/GRipff/Mods/PosLogger/build/sourceSets/main/
+	Failure message: PosLogger (posloggermod) has failed to load correctly
+		java.lang.IllegalArgumentException: Failed to register net.gripff.posloggermod.Config: No declared methods found in net.gripff.posloggermod.Config. Note that listener inheritance is not supported. If you are trying to inherit listeners, please use @Override and @SubscribeEvent on the method in the subclass.
+	Mod Version: 0.1-Forge-26.3
+	Mod Issue URL: NOT PROVIDED
+	Exception message: java.lang.IllegalArgumentException: Failed to register net.gripff.posloggermod.Config: No declared methods found in net.gripff.posloggermod.Config. Note that listener inheritance is not supported. If you are trying to inherit listeners, please use @Override and @SubscribeEvent on the method in the subclass.
+Stacktrace:
+	at LAYER PLUGIN/net.minecraftforge.javafmlmod@26.3-66.1.8/net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber$EventBusSubscriberLogic.fail(AutomaticEventSubscriber.java:328) ~[javafmllanguage-26.3-66.1.8.jar!/:66.1.8]
+	at LAYER PLUGIN/net.minecraftforge.javafmlmod@26.3-66.1.8/net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber$EventBusSubscriberLogic.registerStrict(AutomaticEventSubscriber.java:191) ~[javafmllanguage-26.3-66.1.8.jar!/:66.1.8]
+	at LAYER PLUGIN/net.minecraftforge.javafmlmod@26.3-66.1.8/net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber$EventBusSubscriberLogic.register(AutomaticEventSubscriber.java:126) ~[javafmllanguage-26.3-66.1.8.jar!/:66.1.8]
+	at LAYER PLUGIN/net.minecraftforge.javafmlmod@26.3-66.1.8/net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber.inject(AutomaticEventSubscriber.java:84) ~[javafmllanguage-26.3-66.1.8.jar!/:66.1.8]
+	at LAYER PLUGIN/net.minecraftforge.javafmlmod@26.3-66.1.8/net.minecraftforge.fml.javafmlmod.FMLModContainer.constructMod(FMLModContainer.java:152) ~[javafmllanguage-26.3-66.1.8.jar!/:66.1.8]
+	at LAYER PLUGIN/net.minecraftforge.fmlcore@26.3-66.1.8/net.minecraftforge.fml.ModStateTransitionHelper.lambda$addCompletableFutureTaskForModDispatch$0(ModStateTransitionHelper.java:135) ~[fmlcore-26.3-66.1.8.jar!/:66.1.8]
+	at java.base/java.util.concurrent.CompletableFuture$UniRun.tryFire(CompletableFuture.java:808) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$Completion.exec(CompletableFuture.java:504) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
+Transformer Audit:
+
+
+-- System Details --
+Details:
+	Minecraft Version: 26.3
+	Minecraft Version ID: 26.3
+	Operating System: Windows 10 (amd64) version 10.0
+	Java Version: 25.0.5, Eclipse Adoptium
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Eclipse Adoptium
+	Memory: 267501040 bytes (255 MiB) / 786432000 bytes (750 MiB) up to 2136997888 bytes (2038 MiB)
+	Memory (heap): init: 128MiB, used: 493MiB, committed: 750MiB, max: 2038MiB
+	Memory (non-heap): init: 007MiB, used: 175MiB, committed: 178MiB, max: 000MiB
+	CPUs: 4
+	Processor Vendor: GenuineIntel
+	Processor Name: Intel(R) Core(TM) i5 CPU         760  @ 2.80GHz
+	Identifier: Intel64 Family 6 Model 30 Stepping 5
+	Microarchitecture: Nehalem (Client) / Nehalem (Server)
+	Frequency (GHz): 2.79
+	Number of physical packages: 1
+	Number of physical CPUs: 4
+	Number of logical CPUs: 4
+	Graphics card #0 name: NVIDIA GeForce GTX 550 Ti
+	Graphics card #0 vendor: NVIDIA
+	Graphics card #0 VRAM (MiB): 1024.00
+	Graphics card #0 deviceId: VideoController1
+	Graphics card #0 versionInfo: 23.21.13.9135
+	Memory slot #0 capacity (MiB): 4096.00
+	Memory slot #0 clockSpeed (GHz): 1.33
+	Memory slot #0 type: DDR3
+	Memory slot #1 capacity (MiB): 4096.00
+	Memory slot #1 clockSpeed (GHz): 1.33
+	Memory slot #1 type: DDR3
+	Virtual memory max (MiB): 18391.08
+	Virtual memory used (MiB): 10874.14
+	Swap memory total (MiB): 10240.00
+	Swap memory used (MiB): 637.11
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 4234.34, total: 50272.99
+	Space in storage for workdir (MiB): available: 128381.27, total: 177633.00
+	Operating System Version: Microsoft Windows 10 build 19045
+	Process Elevated: false
+	Process Loads: Uptime: 46s, user: 95s (203.70%), kernel: 8s (17.67%), total: 103s (221.37%)
+	Process Virtual Size (MiB): 484.25
+	Process Resident Size (MiB): 1121.43
+	JVM Flags: 2 total; -XX:+UseCompactObjectHeaders -XX:StackShadowPages=32
+	Debug Flags: 0 total; 
+	ModLauncher: 10.2
+	ModLauncher launch target: forge_userdev_client
+	ModLauncher naming: mcp
+	ModLauncher services: 
+		/ slf4jfixer PLUGINSERVICE 
+		/ runtimedistcleaner PLUGINSERVICE 
+		/ runtime_enum_extender PLUGINSERVICE 
+		/ capability_token_subclass PLUGINSERVICE 
+		/ accesstransformer PLUGINSERVICE 
+		/ mixin PLUGINSERVICE 
+		/ fml TRANSFORMATIONSERVICE 
+		/ forge TRANSFORMATIONSERVICE 
+		/ mixin TRANSFORMATIONSERVICE 
+	FML Language Providers: 
+		lowcodefml@66.1.8
+		minecraft@66.1.8
+		javafml@66.1.8
+	Mod List: 
+		union:/E:/GRipff/Mods/PosLogger/.gradle/mavenizer/|Minecraft                     |minecraft                     |26.3                |COMMON_SET|Manifest: NOSIGNATURE
+		E:\GRipff\Mods\PosLogger\build\sourceSets\main    |PosLogger                     |posloggermod                  |0.1-Forge-26.3      |ERROR     |Manifest: NOSIGNATURE
+		union:/E:/GRipff/Mods/PosLogger/.gradle/mavenizer/|Forge                         |forge                         |66.1.8              |COMMON_SET|Manifest: NOSIGNATURE
+	Crash Report UUID: d2f87daf-895b-4af1-9b7f-a586fd5dff0f
+	FML: 66.1.8
+	Forge: net.minecraftforge:66.1.8

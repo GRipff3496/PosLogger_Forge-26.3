@@ -1,0 +1,2 @@
+/tick rate 2400
+/tick rate 20

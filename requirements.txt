@@ -1,0 +1,5 @@
+# No external Python dependencies — logFilter.py uses only the Python standard library.
+# Requires Python 3.9+.
+#
+# Java side (PosLogger Forge mod) is NOT installed via pip.
+# Requires: JDK 17, plus Gradle/Maven to resolve Forge, Gson, SLF4J.

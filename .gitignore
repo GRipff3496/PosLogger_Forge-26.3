@@ -1,0 +1,38 @@
+# Eclipse
+/bin/
+*.launch
+.settings/
+.metadata/
+.classpath
+.project
+
+# IDEA
+/out/
+*.ipr
+*.iws
+*.iml
+.idea/
+
+# Gradle
+/build/
+/.gradle/
+
+# Other
+/eclipse/
+/run/
+
+# Files from Forge MDK
+forge_README.txt
+forge*changelog.txt
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Mod & logFilter output dirs
+/filtered/
+/logs/
+/posloggerreports/
