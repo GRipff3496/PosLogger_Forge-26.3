@@ -84,11 +84,11 @@ All settings live in `config/settings.json`:
 {
     "comment_": "Global variables for the project. Paths are absolute.",
     "variables": {
-        "mod_logs_path": "E:/.../posloggerreports",
-        "filtered_logs_path": "E:/.../filtered/filtered.log",
-        "logfilter_logs_path": "E:/.../logs/logFilter.log",
-        "filter_by": "minecraft:player",
-        "delete_old_logs": true,
+        "mod_logs_path": "~/posloggerreports",
+        "filtered_logs_path": "~/filtered/filtered.log",
+        "logfilter_logs_path": "~/logs/logFilter.log",
+        "filter_by": "poslogger",
+        "delete_old_logs": false,
         "mod_interval_ticks": 2400
     }
 }
